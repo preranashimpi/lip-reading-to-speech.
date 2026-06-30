@@ -1,0 +1,25 @@
+# Core
+numpy==1.26.4
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+
+# Deep Learning
+torch==2.3.1
+torchvision==0.18.1
+
+# UI
+streamlit==1.36.0
+
+# Text to Speech
+gTTS==2.5.1
+pyttsx3==2.90
+
+# Utils
+pandas==2.2.2
+tqdm==4.66.4
+PyYAML==6.0.1
+matplotlib==3.9.0
+scikit-learn==1.5.0
+av==12.1.0
+imageio==2.34.1
+imageio-ffmpeg==0.5.1
