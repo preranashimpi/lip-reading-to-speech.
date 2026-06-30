@@ -1,0 +1,37 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+logs/
+*.log
+
+# Dataset (too large for git — download separately, see README)
+dataset/raw/
+dataset/processed/
+dataset/align/
+
+# Trained model weights (too large for git)
+trained_model/*.pt
+trained_model/*.pth
+
+# Outputs generated at runtime
+outputs/audio/*
+outputs/prediction_history.csv
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
